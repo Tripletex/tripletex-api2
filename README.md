@@ -17,6 +17,10 @@
 
 ## Code examples
 
+- [Partner integration starter](https://github.com/Tripletex/tripletex-partner-integration-starter): connect a customer's company to your [partner integration](https://developer.tripletex.no/docs/documentation/partner-integrations/).
+
+The Bash, Java and Python examples sign in with a consumer token and an employee token, the [legacy login flow](https://developer.tripletex.no/docs/documentation/consumer-token-integrations/).
+
 - [Bash (shell script)](examples/bash)
   - [Simple authentication use-case](examples/bash/authentication/example.sh)
   - [Checksum](examples/bash/checksum)
